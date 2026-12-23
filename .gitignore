@@ -1,0 +1,98 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local ChromaDB index
+index/chroma/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+dataset/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Machine Learning
+# ==============================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+
+# ==============================
+# Datasets
+# ==============================
+data/
+datasets/
+CICIoT2023/
+*.csv
+*.parquet
+*.feather
+
+# ==============================
+# Experiment Results
+# ==============================
+results/
+runs/
+outputs/
+logs/
+*.log
+*.csv
+
+# ==============================
+# Blockchain / Solidity
+# ==============================
+artifacts/
+cache/
+broadcast/
+node_modules/
+.env
+
+# ==============================
+# IDE and OS
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Secrets and credentials
+# ==============================
+*.pem
+*.key
+secrets.json
+credentials.json

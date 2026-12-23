@@ -1,0 +1,1 @@
+{"question_id": "qst_0001", "answer": "The default size limits for multipart upload support on the OpenAI-compatible API endpoints are:\n\n* **Per-file size (`max_file_size`):** 10MiB [1][2]\n* **Total request size (`max_total_request_size`):** 50MiB [1][2]", "document_ids": ["dsid_ae068ee4aa9640159427cd941bef0238", "dsid_ae068ee4aa9640159427cd941bef0238"]}
